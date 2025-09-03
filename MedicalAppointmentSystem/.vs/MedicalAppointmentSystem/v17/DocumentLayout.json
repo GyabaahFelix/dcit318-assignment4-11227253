@@ -1,0 +1,353 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1AF03A37-2DF0-41F1-ACBB-E34BCA94251A}|MedicalAppointmentSystem\\MedicalAppointmentSystem.csproj|c:\\disk d\\studies\\sem2\\lecture slides\\programming2\\assignments\\assignment4\\medicalappointmentsystem\\medicalappointmentsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AF03A37-2DF0-41F1-ACBB-E34BCA94251A}|MedicalAppointmentSystem\\MedicalAppointmentSystem.csproj|solutionrelative:medicalappointmentsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AF03A37-2DF0-41F1-ACBB-E34BCA94251A}|MedicalAppointmentSystem\\MedicalAppointmentSystem.csproj|C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\medicalappointmentsystem\\manageappointmentsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AF03A37-2DF0-41F1-ACBB-E34BCA94251A}|MedicalAppointmentSystem\\MedicalAppointmentSystem.csproj|solutionrelative:medicalappointmentsystem\\manageappointmentsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AF03A37-2DF0-41F1-ACBB-E34BCA94251A}|MedicalAppointmentSystem\\MedicalAppointmentSystem.csproj|C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\medicalappointmentsystem\\manageappointmentsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AF03A37-2DF0-41F1-ACBB-E34BCA94251A}|MedicalAppointmentSystem\\MedicalAppointmentSystem.csproj|solutionrelative:medicalappointmentsystem\\manageappointmentsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AF03A37-2DF0-41F1-ACBB-E34BCA94251A}|MedicalAppointmentSystem\\MedicalAppointmentSystem.csproj|C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\medicalappointmentsystem\\manageappointmentsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1AF03A37-2DF0-41F1-ACBB-E34BCA94251A}|MedicalAppointmentSystem\\MedicalAppointmentSystem.csproj|solutionrelative:medicalappointmentsystem\\manageappointmentsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AF03A37-2DF0-41F1-ACBB-E34BCA94251A}|MedicalAppointmentSystem\\MedicalAppointmentSystem.csproj|C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\medicalappointmentsystem\\addappointmentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AF03A37-2DF0-41F1-ACBB-E34BCA94251A}|MedicalAppointmentSystem\\MedicalAppointmentSystem.csproj|solutionrelative:medicalappointmentsystem\\addappointmentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AF03A37-2DF0-41F1-ACBB-E34BCA94251A}|MedicalAppointmentSystem\\MedicalAppointmentSystem.csproj|C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\medicalappointmentsystem\\addappointmentform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AF03A37-2DF0-41F1-ACBB-E34BCA94251A}|MedicalAppointmentSystem\\MedicalAppointmentSystem.csproj|solutionrelative:medicalappointmentsystem\\addappointmentform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AF03A37-2DF0-41F1-ACBB-E34BCA94251A}|MedicalAppointmentSystem\\MedicalAppointmentSystem.csproj|C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\medicalappointmentsystem\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1AF03A37-2DF0-41F1-ACBB-E34BCA94251A}|MedicalAppointmentSystem\\MedicalAppointmentSystem.csproj|solutionrelative:medicalappointmentsystem\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AF03A37-2DF0-41F1-ACBB-E34BCA94251A}|MedicalAppointmentSystem\\MedicalAppointmentSystem.csproj|C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\medicalappointmentsystem\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AF03A37-2DF0-41F1-ACBB-E34BCA94251A}|MedicalAppointmentSystem\\MedicalAppointmentSystem.csproj|solutionrelative:medicalappointmentsystem\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AF03A37-2DF0-41F1-ACBB-E34BCA94251A}|MedicalAppointmentSystem\\MedicalAppointmentSystem.csproj|C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\medicalappointmentsystem\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AF03A37-2DF0-41F1-ACBB-E34BCA94251A}|MedicalAppointmentSystem\\MedicalAppointmentSystem.csproj|solutionrelative:medicalappointmentsystem\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AF03A37-2DF0-41F1-ACBB-E34BCA94251A}|MedicalAppointmentSystem\\MedicalAppointmentSystem.csproj|C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\medicalappointmentsystem\\addappointmentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1AF03A37-2DF0-41F1-ACBB-E34BCA94251A}|MedicalAppointmentSystem\\MedicalAppointmentSystem.csproj|solutionrelative:medicalappointmentsystem\\addappointmentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AF03A37-2DF0-41F1-ACBB-E34BCA94251A}|MedicalAppointmentSystem\\MedicalAppointmentSystem.csproj|C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\medicalappointmentsystem\\appointmentlistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1AF03A37-2DF0-41F1-ACBB-E34BCA94251A}|MedicalAppointmentSystem\\MedicalAppointmentSystem.csproj|solutionrelative:medicalappointmentsystem\\appointmentlistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AF03A37-2DF0-41F1-ACBB-E34BCA94251A}|MedicalAppointmentSystem\\MedicalAppointmentSystem.csproj|C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\medicalappointmentsystem\\patientlistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AF03A37-2DF0-41F1-ACBB-E34BCA94251A}|MedicalAppointmentSystem\\MedicalAppointmentSystem.csproj|solutionrelative:medicalappointmentsystem\\patientlistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AF03A37-2DF0-41F1-ACBB-E34BCA94251A}|MedicalAppointmentSystem\\MedicalAppointmentSystem.csproj|C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\medicalappointmentsystem\\patientlistform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AF03A37-2DF0-41F1-ACBB-E34BCA94251A}|MedicalAppointmentSystem\\MedicalAppointmentSystem.csproj|solutionrelative:medicalappointmentsystem\\patientlistform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AF03A37-2DF0-41F1-ACBB-E34BCA94251A}|MedicalAppointmentSystem\\MedicalAppointmentSystem.csproj|C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\medicalappointmentsystem\\doctorlistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1AF03A37-2DF0-41F1-ACBB-E34BCA94251A}|MedicalAppointmentSystem\\MedicalAppointmentSystem.csproj|solutionrelative:medicalappointmentsystem\\doctorlistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|MedicalAppointmentSystem||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AF03A37-2DF0-41F1-ACBB-E34BCA94251A}|MedicalAppointmentSystem\\MedicalAppointmentSystem.csproj|C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\medicalappointmentsystem\\patientlistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1AF03A37-2DF0-41F1-ACBB-E34BCA94251A}|MedicalAppointmentSystem\\MedicalAppointmentSystem.csproj|solutionrelative:medicalappointmentsystem\\patientlistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AF03A37-2DF0-41F1-ACBB-E34BCA94251A}|MedicalAppointmentSystem\\MedicalAppointmentSystem.csproj|C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\medicalappointmentsystem\\doctorlistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AF03A37-2DF0-41F1-ACBB-E34BCA94251A}|MedicalAppointmentSystem\\MedicalAppointmentSystem.csproj|solutionrelative:medicalappointmentsystem\\doctorlistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AF03A37-2DF0-41F1-ACBB-E34BCA94251A}|MedicalAppointmentSystem\\MedicalAppointmentSystem.csproj|C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\medicalappointmentsystem\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{1AF03A37-2DF0-41F1-ACBB-E34BCA94251A}|MedicalAppointmentSystem\\MedicalAppointmentSystem.csproj|solutionrelative:medicalappointmentsystem\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AF03A37-2DF0-41F1-ACBB-E34BCA94251A}|MedicalAppointmentSystem\\MedicalAppointmentSystem.csproj|C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\medicalappointmentsystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AF03A37-2DF0-41F1-ACBB-E34BCA94251A}|MedicalAppointmentSystem\\MedicalAppointmentSystem.csproj|solutionrelative:medicalappointmentsystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AF03A37-2DF0-41F1-ACBB-E34BCA94251A}|MedicalAppointmentSystem\\MedicalAppointmentSystem.csproj|C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\medicalappointmentsystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1AF03A37-2DF0-41F1-ACBB-E34BCA94251A}|MedicalAppointmentSystem\\MedicalAppointmentSystem.csproj|solutionrelative:medicalappointmentsystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AF03A37-2DF0-41F1-ACBB-E34BCA94251A}|MedicalAppointmentSystem\\MedicalAppointmentSystem.csproj|C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\medicalappointmentsystem\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AF03A37-2DF0-41F1-ACBB-E34BCA94251A}|MedicalAppointmentSystem\\MedicalAppointmentSystem.csproj|solutionrelative:medicalappointmentsystem\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppointmentListForm.cs [Design]",
+              "DocumentMoniker": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\MedicalAppointmentSystem\\AppointmentListForm.cs",
+              "RelativeDocumentMoniker": "MedicalAppointmentSystem\\AppointmentListForm.cs",
+              "ToolTip": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\MedicalAppointmentSystem\\AppointmentListForm.cs [Design]",
+              "RelativeToolTip": "MedicalAppointmentSystem\\AppointmentListForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T15:37:28.788Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ManageAppointmentsForm.cs",
+              "DocumentMoniker": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\MedicalAppointmentSystem\\ManageAppointmentsForm.cs",
+              "RelativeDocumentMoniker": "MedicalAppointmentSystem\\ManageAppointmentsForm.cs",
+              "ToolTip": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\MedicalAppointmentSystem\\ManageAppointmentsForm.cs",
+              "RelativeToolTip": "MedicalAppointmentSystem\\ManageAppointmentsForm.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAwwHAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T14:22:12.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ManageAppointmentsForm.cs [Design]",
+              "DocumentMoniker": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\MedicalAppointmentSystem\\ManageAppointmentsForm.cs",
+              "RelativeDocumentMoniker": "MedicalAppointmentSystem\\ManageAppointmentsForm.cs",
+              "ToolTip": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\MedicalAppointmentSystem\\ManageAppointmentsForm.cs [Design]",
+              "RelativeToolTip": "MedicalAppointmentSystem\\ManageAppointmentsForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T13:54:47.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AddAppointmentForm.cs",
+              "DocumentMoniker": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\MedicalAppointmentSystem\\AddAppointmentForm.cs",
+              "RelativeDocumentMoniker": "MedicalAppointmentSystem\\AddAppointmentForm.cs",
+              "ToolTip": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\MedicalAppointmentSystem\\AddAppointmentForm.cs",
+              "RelativeToolTip": "MedicalAppointmentSystem\\AddAppointmentForm.cs",
+              "ViewState": "AgIAAHQAAAAAAAAAAAAAAHAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T16:27:58.479Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\MedicalAppointmentSystem\\Program.cs",
+              "RelativeDocumentMoniker": "MedicalAppointmentSystem\\Program.cs",
+              "ToolTip": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\MedicalAppointmentSystem\\Program.cs",
+              "RelativeToolTip": "MedicalAppointmentSystem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T13:32:51.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ManageAppointmentsForm.Designer.cs",
+              "DocumentMoniker": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\MedicalAppointmentSystem\\ManageAppointmentsForm.Designer.cs",
+              "RelativeDocumentMoniker": "MedicalAppointmentSystem\\ManageAppointmentsForm.Designer.cs",
+              "ToolTip": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\MedicalAppointmentSystem\\ManageAppointmentsForm.Designer.cs",
+              "RelativeToolTip": "MedicalAppointmentSystem\\ManageAppointmentsForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T14:22:30.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AddAppointmentForm.Designer.cs",
+              "DocumentMoniker": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\MedicalAppointmentSystem\\AddAppointmentForm.Designer.cs",
+              "RelativeDocumentMoniker": "MedicalAppointmentSystem\\AddAppointmentForm.Designer.cs",
+              "ToolTip": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\MedicalAppointmentSystem\\AddAppointmentForm.Designer.cs",
+              "RelativeToolTip": "MedicalAppointmentSystem\\AddAppointmentForm.Designer.cs",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAgwIMAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T16:20:47.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainForm.cs [Design]",
+              "DocumentMoniker": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\MedicalAppointmentSystem\\MainForm.cs",
+              "RelativeDocumentMoniker": "MedicalAppointmentSystem\\MainForm.cs",
+              "ToolTip": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\MedicalAppointmentSystem\\MainForm.cs [Design]",
+              "RelativeToolTip": "MedicalAppointmentSystem\\MainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T13:46:19.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AddAppointmentForm.cs [Design]",
+              "DocumentMoniker": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\MedicalAppointmentSystem\\AddAppointmentForm.cs",
+              "RelativeDocumentMoniker": "MedicalAppointmentSystem\\AddAppointmentForm.cs",
+              "ToolTip": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\MedicalAppointmentSystem\\AddAppointmentForm.cs [Design]",
+              "RelativeToolTip": "MedicalAppointmentSystem\\AddAppointmentForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T16:29:32.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\MedicalAppointmentSystem\\MainForm.cs",
+              "RelativeDocumentMoniker": "MedicalAppointmentSystem\\MainForm.cs",
+              "ToolTip": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\MedicalAppointmentSystem\\MainForm.cs",
+              "RelativeToolTip": "MedicalAppointmentSystem\\MainForm.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAkwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T13:48:51.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\MedicalAppointmentSystem\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "MedicalAppointmentSystem\\MainForm.Designer.cs",
+              "ToolTip": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\MedicalAppointmentSystem\\MainForm.Designer.cs",
+              "RelativeToolTip": "MedicalAppointmentSystem\\MainForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T13:49:33.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PatientListForm.Designer.cs",
+              "DocumentMoniker": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\MedicalAppointmentSystem\\PatientListForm.Designer.cs",
+              "RelativeDocumentMoniker": "MedicalAppointmentSystem\\PatientListForm.Designer.cs",
+              "ToolTip": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\MedicalAppointmentSystem\\PatientListForm.Designer.cs",
+              "RelativeToolTip": "MedicalAppointmentSystem\\PatientListForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T15:32:56.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PatientListForm.cs",
+              "DocumentMoniker": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\MedicalAppointmentSystem\\PatientListForm.cs",
+              "RelativeDocumentMoniker": "MedicalAppointmentSystem\\PatientListForm.cs",
+              "ToolTip": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\MedicalAppointmentSystem\\PatientListForm.cs",
+              "RelativeToolTip": "MedicalAppointmentSystem\\PatientListForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T14:28:12.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DoctorListForm.cs [Design]",
+              "DocumentMoniker": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\MedicalAppointmentSystem\\DoctorListForm.cs",
+              "RelativeDocumentMoniker": "MedicalAppointmentSystem\\DoctorListForm.cs",
+              "ToolTip": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\MedicalAppointmentSystem\\DoctorListForm.cs [Design]",
+              "RelativeToolTip": "MedicalAppointmentSystem\\DoctorListForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T14:01:20.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PatientListForm.cs [Design]",
+              "DocumentMoniker": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\MedicalAppointmentSystem\\PatientListForm.cs",
+              "RelativeDocumentMoniker": "MedicalAppointmentSystem\\PatientListForm.cs",
+              "ToolTip": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\MedicalAppointmentSystem\\PatientListForm.cs [Design]",
+              "RelativeToolTip": "MedicalAppointmentSystem\\PatientListForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T14:25:37.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MedicalAppointmentSystem",
+              "DocumentMoniker": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\MedicalAppointmentSystem\\MedicalAppointmentSystem.csproj",
+              "RelativeDocumentMoniker": "MedicalAppointmentSystem\\MedicalAppointmentSystem.csproj",
+              "ToolTip": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\MedicalAppointmentSystem\\MedicalAppointmentSystem.csproj",
+              "RelativeToolTip": "MedicalAppointmentSystem\\MedicalAppointmentSystem.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-08-18T15:25:01.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DoctorListForm.cs",
+              "DocumentMoniker": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\MedicalAppointmentSystem\\DoctorListForm.cs",
+              "RelativeDocumentMoniker": "MedicalAppointmentSystem\\DoctorListForm.cs",
+              "ToolTip": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\MedicalAppointmentSystem\\DoctorListForm.cs",
+              "RelativeToolTip": "MedicalAppointmentSystem\\DoctorListForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T14:04:10.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\MedicalAppointmentSystem\\App.config",
+              "RelativeDocumentMoniker": "MedicalAppointmentSystem\\App.config",
+              "ToolTip": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\MedicalAppointmentSystem\\App.config",
+              "RelativeToolTip": "MedicalAppointmentSystem\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-08-18T13:40:11.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\MedicalAppointmentSystem\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "MedicalAppointmentSystem\\Form1.Designer.cs",
+              "ToolTip": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\MedicalAppointmentSystem\\Form1.Designer.cs",
+              "RelativeToolTip": "MedicalAppointmentSystem\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T11:38:33.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\MedicalAppointmentSystem\\Form1.cs",
+              "RelativeDocumentMoniker": "MedicalAppointmentSystem\\Form1.cs",
+              "ToolTip": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\MedicalAppointmentSystem\\Form1.cs",
+              "RelativeToolTip": "MedicalAppointmentSystem\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T11:26:42.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\MedicalAppointmentSystem\\Form1.cs",
+              "RelativeDocumentMoniker": "MedicalAppointmentSystem\\Form1.cs",
+              "ToolTip": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\MedicalAppointmentSystem\\MedicalAppointmentSystem\\Form1.cs [Design]",
+              "RelativeToolTip": "MedicalAppointmentSystem\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T11:26:22.68Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

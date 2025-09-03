@@ -1,0 +1,16 @@
+C:\Disk D\Studies\Sem2\Lecture Slides\Programming2\Assignments\Assignment4\PharmacySystem\PharmacySystem\bin\Debug\PharmacySystem.exe.config
+C:\Disk D\Studies\Sem2\Lecture Slides\Programming2\Assignments\Assignment4\PharmacySystem\PharmacySystem\bin\Debug\PharmacySystem.exe
+C:\Disk D\Studies\Sem2\Lecture Slides\Programming2\Assignments\Assignment4\PharmacySystem\PharmacySystem\bin\Debug\PharmacySystem.pdb
+C:\Disk D\Studies\Sem2\Lecture Slides\Programming2\Assignments\Assignment4\PharmacySystem\PharmacySystem\obj\Debug\PharmacySystem.csproj.AssemblyReference.cache
+C:\Disk D\Studies\Sem2\Lecture Slides\Programming2\Assignments\Assignment4\PharmacySystem\PharmacySystem\obj\Debug\PharmacySystem.MainFormPharmacy.resources
+C:\Disk D\Studies\Sem2\Lecture Slides\Programming2\Assignments\Assignment4\PharmacySystem\PharmacySystem\obj\Debug\PharmacySystem.Properties.Resources.resources
+C:\Disk D\Studies\Sem2\Lecture Slides\Programming2\Assignments\Assignment4\PharmacySystem\PharmacySystem\obj\Debug\PharmacySystem.csproj.GenerateResource.cache
+C:\Disk D\Studies\Sem2\Lecture Slides\Programming2\Assignments\Assignment4\PharmacySystem\PharmacySystem\obj\Debug\PharmacySystem.csproj.CoreCompileInputs.cache
+C:\Disk D\Studies\Sem2\Lecture Slides\Programming2\Assignments\Assignment4\PharmacySystem\PharmacySystem\obj\Debug\PharmacySystem.exe
+C:\Disk D\Studies\Sem2\Lecture Slides\Programming2\Assignments\Assignment4\PharmacySystem\PharmacySystem\obj\Debug\PharmacySystem.pdb
+C:\Disk D\Studies\Sem2\Lecture Slides\Programming2\Assignments\Assignment4\PharmacySystem\PharmacySystem\obj\Debug\PharmacySystem.exe.config
+C:\Disk D\Studies\Sem2\Lecture Slides\Programming2\Assignments\Assignment4\PharmacySystem\PharmacySystem\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Disk D\Studies\Sem2\Lecture Slides\Programming2\Assignments\Assignment4\PharmacySystem\PharmacySystem\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Disk D\Studies\Sem2\Lecture Slides\Programming2\Assignments\Assignment4\PharmacySystem\PharmacySystem\obj\Debug\Pharmacy.8C55EECD.Up2Date
+C:\Disk D\Studies\Sem2\Lecture Slides\Programming2\Assignments\Assignment4\PharmacySystem\PharmacySystem\obj\Debug\PharmacySystem.MedicineListForm.resources
+C:\Disk D\Studies\Sem2\Lecture Slides\Programming2\Assignments\Assignment4\PharmacySystem\PharmacySystem\obj\Debug\PharmacySystem.AddMedicineForm.resources

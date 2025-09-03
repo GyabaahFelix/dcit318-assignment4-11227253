@@ -1,0 +1,307 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\PharmacySystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{78271F97-6006-4780-83DC-9E578AE77ED6}|PharmacySystem\\PharmacySystem.csproj|c:\\disk d\\studies\\sem2\\lecture slides\\programming2\\assignments\\assignment4\\pharmacysystem\\pharmacysystem\\customerlistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{78271F97-6006-4780-83DC-9E578AE77ED6}|PharmacySystem\\PharmacySystem.csproj|solutionrelative:pharmacysystem\\customerlistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78271F97-6006-4780-83DC-9E578AE77ED6}|PharmacySystem\\PharmacySystem.csproj|c:\\disk d\\studies\\sem2\\lecture slides\\programming2\\assignments\\assignment4\\pharmacysystem\\pharmacysystem\\customerlistform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78271F97-6006-4780-83DC-9E578AE77ED6}|PharmacySystem\\PharmacySystem.csproj|solutionrelative:pharmacysystem\\customerlistform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78271F97-6006-4780-83DC-9E578AE77ED6}|PharmacySystem\\PharmacySystem.csproj|c:\\disk d\\studies\\sem2\\lecture slides\\programming2\\assignments\\assignment4\\pharmacysystem\\pharmacysystem\\customerlistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78271F97-6006-4780-83DC-9E578AE77ED6}|PharmacySystem\\PharmacySystem.csproj|solutionrelative:pharmacysystem\\customerlistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78271F97-6006-4780-83DC-9E578AE77ED6}|PharmacySystem\\PharmacySystem.csproj|c:\\disk d\\studies\\sem2\\lecture slides\\programming2\\assignments\\assignment4\\pharmacysystem\\pharmacysystem\\saleslistform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78271F97-6006-4780-83DC-9E578AE77ED6}|PharmacySystem\\PharmacySystem.csproj|solutionrelative:pharmacysystem\\saleslistform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78271F97-6006-4780-83DC-9E578AE77ED6}|PharmacySystem\\PharmacySystem.csproj|c:\\disk d\\studies\\sem2\\lecture slides\\programming2\\assignments\\assignment4\\pharmacysystem\\pharmacysystem\\medicinelistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{78271F97-6006-4780-83DC-9E578AE77ED6}|PharmacySystem\\PharmacySystem.csproj|solutionrelative:pharmacysystem\\medicinelistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78271F97-6006-4780-83DC-9E578AE77ED6}|PharmacySystem\\PharmacySystem.csproj|c:\\disk d\\studies\\sem2\\lecture slides\\programming2\\assignments\\assignment4\\pharmacysystem\\pharmacysystem\\medicinelistform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78271F97-6006-4780-83DC-9E578AE77ED6}|PharmacySystem\\PharmacySystem.csproj|solutionrelative:pharmacysystem\\medicinelistform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78271F97-6006-4780-83DC-9E578AE77ED6}|PharmacySystem\\PharmacySystem.csproj|c:\\disk d\\studies\\sem2\\lecture slides\\programming2\\assignments\\assignment4\\pharmacysystem\\pharmacysystem\\editmedicineform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78271F97-6006-4780-83DC-9E578AE77ED6}|PharmacySystem\\PharmacySystem.csproj|solutionrelative:pharmacysystem\\editmedicineform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78271F97-6006-4780-83DC-9E578AE77ED6}|PharmacySystem\\PharmacySystem.csproj|c:\\disk d\\studies\\sem2\\lecture slides\\programming2\\assignments\\assignment4\\pharmacysystem\\pharmacysystem\\addmedicineform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78271F97-6006-4780-83DC-9E578AE77ED6}|PharmacySystem\\PharmacySystem.csproj|solutionrelative:pharmacysystem\\addmedicineform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78271F97-6006-4780-83DC-9E578AE77ED6}|PharmacySystem\\PharmacySystem.csproj|c:\\disk d\\studies\\sem2\\lecture slides\\programming2\\assignments\\assignment4\\pharmacysystem\\pharmacysystem\\addmedicineform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78271F97-6006-4780-83DC-9E578AE77ED6}|PharmacySystem\\PharmacySystem.csproj|solutionrelative:pharmacysystem\\addmedicineform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78271F97-6006-4780-83DC-9E578AE77ED6}|PharmacySystem\\PharmacySystem.csproj|c:\\disk d\\studies\\sem2\\lecture slides\\programming2\\assignments\\assignment4\\pharmacysystem\\pharmacysystem\\editmedicineform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78271F97-6006-4780-83DC-9E578AE77ED6}|PharmacySystem\\PharmacySystem.csproj|solutionrelative:pharmacysystem\\editmedicineform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78271F97-6006-4780-83DC-9E578AE77ED6}|PharmacySystem\\PharmacySystem.csproj|c:\\disk d\\studies\\sem2\\lecture slides\\programming2\\assignments\\assignment4\\pharmacysystem\\pharmacysystem\\medicinelistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78271F97-6006-4780-83DC-9E578AE77ED6}|PharmacySystem\\PharmacySystem.csproj|solutionrelative:pharmacysystem\\medicinelistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78271F97-6006-4780-83DC-9E578AE77ED6}|PharmacySystem\\PharmacySystem.csproj|c:\\disk d\\studies\\sem2\\lecture slides\\programming2\\assignments\\assignment4\\pharmacysystem\\pharmacysystem\\editmedicineform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{78271F97-6006-4780-83DC-9E578AE77ED6}|PharmacySystem\\PharmacySystem.csproj|solutionrelative:pharmacysystem\\editmedicineform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78271F97-6006-4780-83DC-9E578AE77ED6}|PharmacySystem\\PharmacySystem.csproj|c:\\disk d\\studies\\sem2\\lecture slides\\programming2\\assignments\\assignment4\\pharmacysystem\\pharmacysystem\\addmedicineform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{78271F97-6006-4780-83DC-9E578AE77ED6}|PharmacySystem\\PharmacySystem.csproj|solutionrelative:pharmacysystem\\addmedicineform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78271F97-6006-4780-83DC-9E578AE77ED6}|PharmacySystem\\PharmacySystem.csproj|c:\\disk d\\studies\\sem2\\lecture slides\\programming2\\assignments\\assignment4\\pharmacysystem\\pharmacysystem\\mainformpharmacy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{78271F97-6006-4780-83DC-9E578AE77ED6}|PharmacySystem\\PharmacySystem.csproj|solutionrelative:pharmacysystem\\mainformpharmacy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78271F97-6006-4780-83DC-9E578AE77ED6}|PharmacySystem\\PharmacySystem.csproj|c:\\disk d\\studies\\sem2\\lecture slides\\programming2\\assignments\\assignment4\\pharmacysystem\\pharmacysystem\\mainformpharmacy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78271F97-6006-4780-83DC-9E578AE77ED6}|PharmacySystem\\PharmacySystem.csproj|solutionrelative:pharmacysystem\\mainformpharmacy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78271F97-6006-4780-83DC-9E578AE77ED6}|PharmacySystem\\PharmacySystem.csproj|c:\\disk d\\studies\\sem2\\lecture slides\\programming2\\assignments\\assignment4\\pharmacysystem\\pharmacysystem\\saleslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{78271F97-6006-4780-83DC-9E578AE77ED6}|PharmacySystem\\PharmacySystem.csproj|solutionrelative:pharmacysystem\\saleslistform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78271F97-6006-4780-83DC-9E578AE77ED6}|PharmacySystem\\PharmacySystem.csproj|c:\\disk d\\studies\\sem2\\lecture slides\\programming2\\assignments\\assignment4\\pharmacysystem\\pharmacysystem\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{78271F97-6006-4780-83DC-9E578AE77ED6}|PharmacySystem\\PharmacySystem.csproj|solutionrelative:pharmacysystem\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CustomerListForm.cs",
+              "DocumentMoniker": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\PharmacySystem\\PharmacySystem\\CustomerListForm.cs",
+              "RelativeDocumentMoniker": "PharmacySystem\\CustomerListForm.cs",
+              "ToolTip": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\PharmacySystem\\PharmacySystem\\CustomerListForm.cs",
+              "RelativeToolTip": "PharmacySystem\\CustomerListForm.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAwwJAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T20:53:58.701Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SalesListForm.Designer.cs",
+              "DocumentMoniker": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\PharmacySystem\\PharmacySystem\\SalesListForm.Designer.cs",
+              "RelativeDocumentMoniker": "PharmacySystem\\SalesListForm.Designer.cs",
+              "ToolTip": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\PharmacySystem\\PharmacySystem\\SalesListForm.Designer.cs",
+              "RelativeToolTip": "PharmacySystem\\SalesListForm.Designer.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAwwEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T20:52:37.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CustomerListForm.Designer.cs",
+              "DocumentMoniker": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\PharmacySystem\\PharmacySystem\\CustomerListForm.Designer.cs",
+              "RelativeDocumentMoniker": "PharmacySystem\\CustomerListForm.Designer.cs",
+              "ToolTip": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\PharmacySystem\\PharmacySystem\\CustomerListForm.Designer.cs",
+              "RelativeToolTip": "PharmacySystem\\CustomerListForm.Designer.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAwwE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T20:52:07.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AddMedicineForm.Designer.cs",
+              "DocumentMoniker": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\PharmacySystem\\PharmacySystem\\AddMedicineForm.Designer.cs",
+              "RelativeDocumentMoniker": "PharmacySystem\\AddMedicineForm.Designer.cs",
+              "ToolTip": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\PharmacySystem\\PharmacySystem\\AddMedicineForm.Designer.cs",
+              "RelativeToolTip": "PharmacySystem\\AddMedicineForm.Designer.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAwwGsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T18:50:45.405Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CustomerListForm.cs [Design]",
+              "DocumentMoniker": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\PharmacySystem\\PharmacySystem\\CustomerListForm.cs",
+              "RelativeDocumentMoniker": "PharmacySystem\\CustomerListForm.cs",
+              "ToolTip": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\PharmacySystem\\PharmacySystem\\CustomerListForm.cs [Design]",
+              "RelativeToolTip": "PharmacySystem\\CustomerListForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T18:17:50.661Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AddMedicineForm.cs",
+              "DocumentMoniker": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\PharmacySystem\\PharmacySystem\\AddMedicineForm.cs",
+              "RelativeDocumentMoniker": "PharmacySystem\\AddMedicineForm.cs",
+              "ToolTip": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\PharmacySystem\\PharmacySystem\\AddMedicineForm.cs",
+              "RelativeToolTip": "PharmacySystem\\AddMedicineForm.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAwwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T18:51:08.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EditMedicineForm.Designer.cs",
+              "DocumentMoniker": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\PharmacySystem\\PharmacySystem\\EditMedicineForm.Designer.cs",
+              "RelativeDocumentMoniker": "PharmacySystem\\EditMedicineForm.Designer.cs",
+              "ToolTip": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\PharmacySystem\\PharmacySystem\\EditMedicineForm.Designer.cs",
+              "RelativeToolTip": "PharmacySystem\\EditMedicineForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T20:33:42.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MedicineListForm.cs [Design]",
+              "DocumentMoniker": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\PharmacySystem\\PharmacySystem\\MedicineListForm.cs",
+              "RelativeDocumentMoniker": "PharmacySystem\\MedicineListForm.cs",
+              "ToolTip": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\PharmacySystem\\PharmacySystem\\MedicineListForm.cs [Design]",
+              "RelativeToolTip": "PharmacySystem\\MedicineListForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T18:17:34.46Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MedicineListForm.Designer.cs",
+              "DocumentMoniker": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\PharmacySystem\\PharmacySystem\\MedicineListForm.Designer.cs",
+              "RelativeDocumentMoniker": "PharmacySystem\\MedicineListForm.Designer.cs",
+              "ToolTip": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\PharmacySystem\\PharmacySystem\\MedicineListForm.Designer.cs",
+              "RelativeToolTip": "PharmacySystem\\MedicineListForm.Designer.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAwwFQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T18:36:54.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EditMedicineForm.cs",
+              "DocumentMoniker": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\PharmacySystem\\PharmacySystem\\EditMedicineForm.cs",
+              "RelativeDocumentMoniker": "PharmacySystem\\EditMedicineForm.cs",
+              "ToolTip": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\PharmacySystem\\PharmacySystem\\EditMedicineForm.cs",
+              "RelativeToolTip": "PharmacySystem\\EditMedicineForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T20:34:05.546Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MedicineListForm.cs",
+              "DocumentMoniker": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\PharmacySystem\\PharmacySystem\\MedicineListForm.cs",
+              "RelativeDocumentMoniker": "PharmacySystem\\MedicineListForm.cs",
+              "ToolTip": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\PharmacySystem\\PharmacySystem\\MedicineListForm.cs",
+              "RelativeToolTip": "PharmacySystem\\MedicineListForm.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAwwG4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T18:34:14.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EditMedicineForm.cs [Design]",
+              "DocumentMoniker": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\PharmacySystem\\PharmacySystem\\EditMedicineForm.cs",
+              "RelativeDocumentMoniker": "PharmacySystem\\EditMedicineForm.cs",
+              "ToolTip": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\PharmacySystem\\PharmacySystem\\EditMedicineForm.cs [Design]",
+              "RelativeToolTip": "PharmacySystem\\EditMedicineForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T20:33:14.349Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AddMedicineForm.cs [Design]",
+              "DocumentMoniker": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\PharmacySystem\\PharmacySystem\\AddMedicineForm.cs",
+              "RelativeDocumentMoniker": "PharmacySystem\\AddMedicineForm.cs",
+              "ToolTip": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\PharmacySystem\\PharmacySystem\\AddMedicineForm.cs [Design]",
+              "RelativeToolTip": "PharmacySystem\\AddMedicineForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T18:43:33.738Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MainFormPharmacy.cs [Design]",
+              "DocumentMoniker": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\PharmacySystem\\PharmacySystem\\MainFormPharmacy.cs",
+              "RelativeDocumentMoniker": "PharmacySystem\\MainFormPharmacy.cs",
+              "ToolTip": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\PharmacySystem\\PharmacySystem\\MainFormPharmacy.cs [Design]",
+              "RelativeToolTip": "PharmacySystem\\MainFormPharmacy.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T18:19:43.491Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SalesListForm.cs [Design]",
+              "DocumentMoniker": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\PharmacySystem\\PharmacySystem\\SalesListForm.cs",
+              "RelativeDocumentMoniker": "PharmacySystem\\SalesListForm.cs",
+              "ToolTip": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\PharmacySystem\\PharmacySystem\\SalesListForm.cs [Design]",
+              "RelativeToolTip": "PharmacySystem\\SalesListForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T18:18:07.2Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MainFormPharmacy.cs",
+              "DocumentMoniker": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\PharmacySystem\\PharmacySystem\\MainFormPharmacy.cs",
+              "RelativeDocumentMoniker": "PharmacySystem\\MainFormPharmacy.cs",
+              "ToolTip": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\PharmacySystem\\PharmacySystem\\MainFormPharmacy.cs",
+              "RelativeToolTip": "PharmacySystem\\MainFormPharmacy.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T18:18:56.718Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\PharmacySystem\\PharmacySystem\\App.config",
+              "RelativeDocumentMoniker": "PharmacySystem\\App.config",
+              "ToolTip": "C:\\Disk D\\Studies\\Sem2\\Lecture Slides\\Programming2\\Assignments\\Assignment4\\PharmacySystem\\PharmacySystem\\App.config",
+              "RelativeToolTip": "PharmacySystem\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-08-22T18:13:06.218Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
